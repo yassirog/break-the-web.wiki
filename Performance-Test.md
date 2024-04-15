@@ -18,3 +18,11 @@ Als allereerst hebben we de performance test, de website heeft zeer slecht gesco
 De puma website heeft een score van maar 28 van de 100.
 
 ![image](https://github.com/yassirog/break-the-web/assets/144006281/3bec5b89-f55a-4aba-b004-474b3f0c3c81)
+
+Daarnaast kunnen we ook zien hoeveel er per onderdeel is gescoord.
+
+![image](https://github.com/yassirog/break-the-web/assets/144006281/f741e2be-eed7-404e-a511-f7c63afbb0ad)
+
+Er zijn 2 onderdelen die zo slecht zijn gescoord. Dat zijn de volgende onderdelen:
+* SI ( Speed Index ) 
+* TBT ( Total Block Time ) 
