@@ -10,3 +10,11 @@ De onderstaande features ga ik behandelen:
 *  Muis/Trackpad
 *  JavaScript (volledig)
 *  Content/Ad blockers
+
+De website die ik hiervoor heb uitgekozen is: [Puma Website](https://eu.puma.com/nl/nl/home)
+
+## Performance Test
+Als allereerst hebben we de performance test, de website heeft zeer slecht gescoord.
+De puma website heeft een score van maar 28 van de 100.
+
+![image](https://github.com/yassirog/break-the-web/assets/144006281/3bec5b89-f55a-4aba-b004-474b3f0c3c81)
