@@ -26,3 +26,5 @@ Daarnaast kunnen we ook zien hoeveel er per onderdeel is gescoord.
 Er zijn 2 onderdelen die zo slecht zijn gescoord. Dat zijn de volgende onderdelen:
 * SI ( Speed Index ) 
 * TBT ( Total Block Time ) 
+
+Deze 2 waren zo slecht, dat ze beiden 0 punten hebben opgeleverd aan de performance test.
