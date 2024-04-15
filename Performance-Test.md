@@ -25,6 +25,9 @@ Daarnaast kunnen we ook zien hoeveel er per onderdeel is gescoord.
 
 Er zijn 2 onderdelen die zo slecht zijn gescoord. Dat zijn de volgende onderdelen:
 * SI ( Speed Index ) 
+![image](https://github.com/yassirog/break-the-web/assets/144006281/292f302a-734e-40af-8825-ab70d401e9d4)
+
 * TBT ( Total Block Time ) 
+![image](https://github.com/yassirog/break-the-web/assets/144006281/b74291a0-5e18-4f84-8c12-7364a273ef02)
 
 Deze 2 waren zo slecht, dat ze beiden 0 punten hebben opgeleverd aan de performance test.
