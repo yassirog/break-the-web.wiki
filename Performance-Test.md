@@ -3,10 +3,10 @@ Het doel van deze Performance test is uitvogelen wat het voor impact heeft op do
 
 De onderstaande features ga ik behandelen:
 
-1. Performance test & Internet snelheid
-2. Afbeeldingen
-3. Custom fonts/icon fonts
-4. Kleur & kleurenblindheid
-5. Muis/Trackpad
-6. JavaScript (volledig)
-7. Content/Ad blockers
+*  Performance test & Internet snelheid
+*  Afbeeldingen
+*  Custom fonts/icon fonts
+*  Kleur & kleurenblindheid
+*  Muis/Trackpad
+*  JavaScript (volledig)
+*  Content/Ad blockers
