@@ -39,3 +39,4 @@ Ik heb als eerst de afbeeldingen uitgezet en hier beneden zie je de resultaat:
 ![image](https://github.com/yassirog/break-the-web/assets/144006281/8b80e1c6-b97e-477a-a0c7-0a8af1aa8b4e)
 
 Ik heb de afbeeldingen uitgezet en nu zie je eigenlijk dat de HTML nu elkaar overlapt.
+Om dit de voorkomen konden ze misschien een container maken waarin de images komen, zodat wanneer de images niet visible zijn de HTML niet overlapt.
