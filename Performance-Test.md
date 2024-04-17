@@ -53,5 +53,10 @@ JavaScript uit:
 
 Eigenlijk is dit een goede voorbeeld waarom Progressive Enhancement erg belangrijk is. Een fix hiervoor is, is om hun HTML zelf te laden en niet de HTML in te laden met JS.
 
-## Custom fonts/Icon fonts
+## Custom fonts
+Ik heb tot slot ook custom fonts getest, hiervoor heb ik de Firefox browser gebruikt en daar getest of het werkte. In Firefox heb je namelijk een instelling om custom fonts uit te zetten dit heb ik toegepast en dus getest. 
+
+![image](https://github.com/yassirog/break-the-web/assets/144006281/6e9508ce-ceb3-4dbb-a051-f6e390144956)
+
+Hier kwam uit dat Puma een font gebruikt die mijn laptop gewoon ondersteunt, dit betekent echter niet dat als andere gebruikers met andere apparaten dezelfde resultaat zullen krijgen.
 
