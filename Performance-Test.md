@@ -41,3 +41,11 @@ Ik heb als eerst de afbeeldingen uitgezet en hier beneden zie je de resultaat:
 Ik heb de afbeeldingen uitgezet en nu zie je eigenlijk dat de HTML nu elkaar overlapt.
 
 Om dit de voorkomen konden ze misschien een container maken waarin de images komen, zodat wanneer de images niet visible zijn de HTML niet overlapt.
+
+## JavaScript
+Ik was klaar met de afbeeldingen te testen toen ben ik over gegaan naar de JavaScript. Als ik de JavaScript uitschakel valt eigenlijk heel de content weg. Ik zal hieronder 2 foto's erin zetten zodat je beter ziet wat er gebeurd.
+JavaScript aan:
+![image](https://github.com/yassirog/break-the-web/assets/144006281/18b57d7f-a33c-4c90-adeb-b26b4fe33315)
+
+JavaScript uit:
+![image](https://github.com/yassirog/break-the-web/assets/144006281/b46893cd-f8db-4de4-9b62-2ad9b5614467)
