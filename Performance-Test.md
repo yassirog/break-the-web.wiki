@@ -34,3 +34,7 @@ Deze 2 waren zo slecht, dat ze beiden 0 punten hebben opgeleverd aan de performa
 
 ## Afbeeldingen
 Nadat ik de performance test heb afegrond had ik een nieuwe extensie gedownload namelijk de, web developer extension op google chrome. Hierdoor kon ik afbeeldingen testen. 
+Ik heb als eerst de afbeeldingen uitgezet en hier beneden zie je de resultaat:
+![image](https://github.com/yassirog/break-the-web/assets/144006281/8b80e1c6-b97e-477a-a0c7-0a8af1aa8b4e)
+
+Ik heb de afbeeldingen uitgezet en nu zie je eigenlijk dat de HTML nu elkaar overlapt.
