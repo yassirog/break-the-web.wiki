@@ -31,3 +31,6 @@ Er zijn 2 onderdelen die zo slecht zijn gescoord. Dat zijn de volgende onderdele
 ![image](https://github.com/yassirog/break-the-web/assets/144006281/b74291a0-5e18-4f84-8c12-7364a273ef02)
 
 Deze 2 waren zo slecht, dat ze beiden 0 punten hebben opgeleverd aan de performance test.
+
+## Afbeeldingen
+Nadat ik de performance test heb afegrond had ik een nieuwe extensie gedownload namelijk de, web developer extension op google chrome. Hierdoor kon ik afbeeldingen testen. 
