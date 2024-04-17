@@ -44,6 +44,7 @@ Om dit de voorkomen konden ze misschien een container maken waarin de images kom
 
 ## JavaScript
 Ik was klaar met de afbeeldingen te testen toen ben ik over gegaan naar de JavaScript. Als ik de JavaScript uitschakel valt eigenlijk heel de content weg. Ik zal hieronder 2 foto's erin zetten zodat je beter ziet wat er gebeurd.
+
 JavaScript aan:
 ![image](https://github.com/yassirog/break-the-web/assets/144006281/18b57d7f-a33c-4c90-adeb-b26b4fe33315)
 
